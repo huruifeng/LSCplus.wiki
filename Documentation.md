@@ -88,11 +88,11 @@ This tutorial will guide you to get started with LSCplus. If you experience any 
 
 **♦ Step 1 - Prepare Datasets**
 
-Download the [example data](files/data_example.tar.gz) or prepare you own data as required.
+Download the [example data](https://github.com/huruifeng/LSCplus/blob/master/data_example/data/data_example.tar.gz) or prepare you own data as required.
 
-**♦ Step 2 - Check the directory contents and Set [run.cfg](files/run.cfg)**
+**♦ Step 2 - Check the directory contents and Set [run.cfg](https://github.com/huruifeng/LSCplus/blob/master/data_example/data/run.cfg)**
 
-*   1\. Download and extract the [LSCplus](files/LSCplus2.0_cpp.tar.gz) package.
+*   1\. Download and extract the LSCplus [CPP](https://github.com/huruifeng/LSCplus/blob/master/files/LSCplus2.25_cpp.tar.gz) / [Python](https://github.com/huruifeng/LSCplus/blob/master/files/LSCplus2.25_py.tar.gz) package.
 *   2\. Make sure that the files and directories are in correct position with default names.
 *   3\. Set values for parameters in data/run.cfg .
 
