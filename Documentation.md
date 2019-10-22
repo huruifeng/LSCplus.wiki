@@ -191,6 +191,7 @@ All works have been done !
 **♦ Download [LSCplus\_ToolKit](files/LSCplus_ToolKit.tar.gz)**
 
 1\. ConverToPacBio\_q2a.py
+
 ···
     usage: ./ConverToPacBio\_q2a.py input\_filename"
        or: or python ConverToPacBio\_q2a.py input\_filename
@@ -200,7 +201,9 @@ All works have been done !
     where (length) is the length of the read. 
     The default output is LR.fa
 ···
+
 2. SR\_fastq2a.py
+
 ···
     usage: ./SR\_fastq2a.py input\_filename
        or: or python SR\_fastq2a.py input\_filename
@@ -208,7 +211,9 @@ All works have been done !
     Convert Short Reads FASTQ format to FASTA format.
     The default output is "output\_"+input\_filename'	
 ···
+
 3. mergeSR.py 
+
 ···
     usage: ./mergeSR.py filename1 filename2
        or: or mergeSR.py filename1 filename2
@@ -216,7 +221,9 @@ All works have been done !
     Concatenate two short reads files
     The default output is SR.fa
 ···
+
 4. selectTopN.py 
+
 ···
     usage: ./selectTopN.py input\_file N output\_file
        or: or selectTopN.py input\_file N output\_file
@@ -224,7 +231,9 @@ All works have been done !
     Selecte the aligned subsequences for the first N reads;
     and write to output\_file
 ···
+
 5. SR\_pair2single.py
+
 ···
 	 usage: ./SR\_pair2single.py input\_filename
 		or python SR\_pair2single.py input\_filename
