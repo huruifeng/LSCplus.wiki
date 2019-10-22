@@ -43,3 +43,13 @@ _Figure. Outline of error correction. Here, rLR is the raw long read for correct
     ecLR.append(selected_base*HC_count)
 ~~~
 
+## ♣ Statistics
+
+Table 1. The quality of lrLRs and comparison between LSCplus and LSC (Threads=20; LSCplus:SCF=60, LSC:SCD=20). ![](images/t1.png)  
+Table 2. lrLR quality and time consumption of Error Correction（EC） step under different SCF Values (Threads=20; LSC:SCD=20). ![](images/t2.png)
+
+## ♣ Contact
+
+We welcome any comments, suggestions, questions or bug reports.
+
+*   Ruifeng Hu: [huruifeng.cn@hotmail.com](mailto:huruifeng.cn@hotmail.com)
