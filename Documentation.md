@@ -1,6 +1,3 @@
-Document
---------
-
 ## ♣ System Requirements
 
 *   Operating system: Linux or Mac OS !
