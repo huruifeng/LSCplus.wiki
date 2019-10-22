@@ -6,7 +6,7 @@
 *   20 times the amount of input data hard drive space for temporarily output, and at last, these space can be recycled by deleting the temp folder.
 
 ## ♣ Example Data
-     Download the [Example Data](files/data_example.tar.gz).
+     Download the [Example Data](https://github.com/huruifeng/LSCplus/blob/master/data_example/data/data_example.tar.gz).
 
 ## ♣ Prepare Datasets
 **♦ File Format**
@@ -21,7 +21,7 @@
      For a convient using and less configurations, we have set some limitions on LSCplus.
 *   LSCplus package contain an executable file: **LSCplus** and Four necessary folders: **bowtie2, data, script**.
 *   The names of four necessary folders should not be changed.
-*   [Configuration file](files/run.cfg) should be kept in the data folder, named run.cfg.  
+*   [Configuration file](https://github.com/huruifeng/LSCplus/blob/master/data_example/data/run.cfg) should be kept in the data folder, named run.cfg.  
     The position and name of Configuration file should not be changed.
 *   Reads files are recommended to using the default settings：data/LR.fa and data/SR.fa, but you can change these settings in Configuration file.
 
@@ -29,7 +29,7 @@
 
      This is the most important file. It is a text file that contains the path to your sequencer reads and the configuration settings. It is simple to edit and you will need to edit it once for each data-set.
 
-**♦ Example [run.cfg](files/run.cfg) file**
+**♦ Example [run.cfg](https://github.com/huruifeng/LSCplus/blob/master/data_example/data/data_example.tar.gz/run.cfg) file**
 ```
 ###################################################
 #
