@@ -46,8 +46,10 @@ _Figure. Outline of error correction. Here, rLR is the raw long read for correct
 ## ♣ Statistics
 
 Table 1. The quality of lrLRs and comparison between LSCplus and LSC (Threads=20; LSCplus:SCF=60, LSC:SCD=20). 
+
 ![](https://github.com/huruifeng/LSCplus/blob/master/files/t1.png)  
-Table 2. lrLR quality and time consumption of Error Correction（EC） step under different SCF Values (Threads=20; LSC:SCD=20). 
+Table 2. lrLR quality and time consumption of Error Correction（EC） step under different SCF Values (Threads=20; LSC:SCD=20).
+
 ![](https://github.com/huruifeng/LSCplus/blob/master/files/t2.png)
 
 ## ♣ Contact
