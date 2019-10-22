@@ -1,7 +1,9 @@
 ## ♣ Short read-Long read Aligner
 
 LSCplus uses [Bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml) as the short read aligner. Default aligners setting are:  
+~~~bash
 **bowtie2\_options = --end-to-end -a -f -L 15 --mp 1,1 --np 1 --rdg 0,1 --rfg 0,1 --score-min L,0,-0.12 --no-unal**
+~~~
 You can change these settings in configuration file. Please refer to their manuals for more details.
 
 ## ♣ Homopolymer Compression (HC)
