@@ -135,7 +135,7 @@ Finished at: 12h 2m 18s
 ========== bowire2 index LR ==========
 Building a SMALL index
 Settings:
-  Output files: "temp/LR\_NoTails.fa.cps.\*.bt2"
+  Output files: "temp/LR_NoTails.fa.cps.*.bt2"
   Line rate: 6 (line is 64 bytes)
  ...
  ...
@@ -159,16 +159,16 @@ Finished at: 12h 2m 43s
 Finished at: 12h 3m 40s
 ====== samParser SR.??.cps.nav ======
 Finished at: 12h 4m 0s
-========= generate LR\_SR map ==========
+========= generate LR_SR map ==========
 sort finished at: 12h 4m 25s
-Done with generating LR\_SR.map
+Done with generating LR_SR.map
 Finished at: 12h 4m 34s
 ========== Error Corrections ==========
-LR\_lines\_number: 31133
+LR_lines_number: 31133
 Finished at: 12h 4m 57s
 ========== Arrangement and Summarize ==========
-Done with corrected\_LR\_full.fa
-Done with corrected\_LR.fa
+Done with corrected_LR_full.fa
+Done with corrected_LR.fa
 
 Finished at: 12h 4m 57s
 All works have been done !
@@ -178,6 +178,9 @@ All works have been done !
 
 1\. In the process of running LSCplus, two new folders are created:  
 **temp**:This is a temporary directory created during the execution of LSCplus. The results of the initial short reads mapping is stored here, so this directory can be quite large. Note: You can delete this folder after the job is done.  
+
 **output**:This is directory stores all the useful output files after executing LSCplus. It is also created during the execution of LSCplus. 2. Output Files:  
+
 **corrected\_LR.fa**: As long as there are short reads (SR) mapped to a long read, this long read can be corrected at the SR-covered regions. (Please see more details from the paper). The sequence from the left-most SR-covered base to the right-most SR-covered base is outputted in the file.  
+
 **corrected\_LR\_full.fa**: Although the terminus sequences are corrected, they are concatenated with their corrected sequence to be a "full" sequence. Thus, this sequence covers the equivalent length as the raw read and is outputted in the file.
