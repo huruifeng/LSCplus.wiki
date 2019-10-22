@@ -30,7 +30,7 @@
      This is the most important file. It is a text file that contains the path to your sequencer reads and the configuration settings. It is simple to edit and you will need to edit it once for each data-set.
 
 ♦ Example [run.cfg](files/run.cfg) file
-
+```
 ###################################################
 #
 # This cofiguration file contains all settings for a run
@@ -80,3 +80,5 @@ max\_error\_rate = 12
 # Aligner command options   
 # Note: Do not specify number of threads in the command options, it is set through Nthread
 bowtie2\_options = --end-to-end -a -f -L 15 --mp 1,1 --np 1 --rdg 0,1 --rfg 0,1 --score-min L,0,-0.12 --no-unal
+
+```
