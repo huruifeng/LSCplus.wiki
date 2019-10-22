@@ -11,10 +11,10 @@
 ## ♣ Prepare Datasets
 **♦ File Format**
 *   Long reads should be in FASTA format.
-*   <i style="color:#f00;">Single-end short reads are supported (Blank line is not allowed).</i>
-*   fasta/fa format are supported for Short Reads.
+*   <span style="color:red">Single-end short reads are supported (Blank line is not allowed).</span>
+*   <span style="color:red">fasta/fa format are supported for Short Reads.</span>
 *   Length of short reads should be greater or equal to 50bp !
-*   'Q' is used as a key word in LSCplus, There should be no any 'q' or 'Q' in reads files, including sequence tags.
+*   <span style="color:red">'Q' is used as a key word in LSCplus, There should be no any 'q' or 'Q' in reads files, including sequence tags.</span>
 
 **♦ File Path**
 
