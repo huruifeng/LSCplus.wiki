@@ -14,6 +14,8 @@ The single molecule, real time (SMRT) sequencing technology of Pacific Bioscienc
 *   Follow the [Tutorial](Documentation#tutorial) to run LSCplus.
 *   Get the results.
 
+**Please refer the [Wiki Documentation Page](https://github.com/huruifeng/LSCplus/wiki/Documentation) for More details**
+
 ## Note
 *  LSCplus_cpp: Error Correction Step is implemented in C++;
 *  LSCplus_Pyhon: Error Correction Step is implemented in Python.
