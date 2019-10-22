@@ -192,25 +192,25 @@ All works have been done !
 
 1\. ConverToPacBio\_q2a.py
 
-···
-    usage: ./ConverToPacBio\_q2a.py input\_filename"
-       or: or python ConverToPacBio\_q2a.py input\_filename
+~~~
+    usage: ./ConverToPacBio_q2a.py input_filename"
+       or: or python ConverToPacBio_q2a.py input_filename
    
     Convert Long Reads FASTQ format to FASTA format with modified names 
-    (the pacbio reads names should be in the format "name/index/1\_(length)", 
+    (the pacbio reads names should be in the format "name/index/1_(length)", 
     where (length) is the length of the read. 
     The default output is LR.fa
-···
+~~~
 
 2. SR\_fastq2a.py
 
-···
+~~~
     usage: ./SR\_fastq2a.py input\_filename
        or: or python SR\_fastq2a.py input\_filename
    
     Convert Short Reads FASTQ format to FASTA format.
     The default output is "output\_"+input\_filename'	
-···
+~~~
 
 3. mergeSR.py 
 
