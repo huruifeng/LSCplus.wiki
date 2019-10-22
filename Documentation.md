@@ -183,3 +183,49 @@ All works have been done !
 2. Output Files:  
 *  **corrected\_LR.fa**: As long as there are short reads (SR) mapped to a long read, this long read can be corrected at the SR-covered regions. (Please see more details from the paper). The sequence from the left-most SR-covered base to the right-most SR-covered base is outputted in the file.  
 *  **corrected\_LR\_full.fa**: Although the terminus sequences are corrected, they are concatenated with their corrected sequence to be a "full" sequence. Thus, this sequence covers the equivalent length as the raw read and is outputted in the file.
+
+## ♣ LSCplus\_ToolKit Document
+
+     Only FASTA files are supported by the latest LSCplus. We have developed a toolkit (LSCplus\_toolkit) for preparing SR.fa and LR.fa file
+
+**♦ Download [LSCplus\_ToolKit](files/LSCplus_ToolKit.tar.gz)**
+
+1\. ConverToPacBio\_q2a.py
+
+    usage: ./ConverToPacBio\_q2a.py input\_filename"
+       or: or python ConverToPacBio\_q2a.py input\_filename
+   
+    Convert Long Reads FASTQ format to FASTA format with modified names 
+    (the pacbio reads names should be in the format "name/index/1\_(length)", 
+    where (length) is the length of the read. 
+   The default output is LR.fa
+
+2. SR\_fastq2a.py
+
+    usage: ./SR\_fastq2a.py input\_filename
+       or: or python SR\_fastq2a.py input\_filename
+   
+    Convert Short Reads FASTQ format to FASTA format.
+    The default output is "output\_"+input\_filename'	
+
+3. mergeSR.py 
+
+    usage: ./mergeSR.py filename1 filename2
+       or: or mergeSR.py filename1 filename2
+   
+    Concatenate two short reads files
+    The default output is SR.fa
+
+4. selectTopN.py 
+
+    usage: ./selectTopN.py input\_file N output\_file
+       or: or selectTopN.py input\_file N output\_file
+   
+    Selecte the aligned subsequences for the first N reads;
+    and write to output\_file
+
+5. SR\_pair2single.py
+	 usage: ./SR\_pair2single.py input\_filename
+		or python SR\_pair2single.py input\_filename
+	Convert Short Reads Pair-end format to single-end format with modified names 
+	The default output is "output\_"+input\_filename'
