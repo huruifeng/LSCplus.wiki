@@ -82,3 +82,102 @@ max\_error\_rate = 12
 bowtie2\_options = --end-to-end -a -f -L 15 --mp 1,1 --np 1 --rdg 0,1 --rfg 0,1 --score-min L,0,-0.12 --no-unal
 
 ```
+## ♣ Tutorial
+
+This tutorial will guide you to get started with LSCplus. If you experience any problems, please don't hesitate to contact us.
+
+**♦ Step 1 - Prepare Datasets**
+
+Download the [example data](files/data_example.tar.gz) or prepare you own data as required.
+
+**♦ Step 2 - Check the directory contents and Set [run.cfg](files/run.cfg)**
+
+*   1\. Download and extract the [LSCplus](files/LSCplus2.0_cpp.tar.gz) package.
+*   2\. Make sure that the files and directories are in correct position with default names.
+*   3\. Set values for parameters in data/run.cfg .
+
+**♦ Step 3 - Run LSCplus**
+
+1\. Change the folder and make sure that the terminal is pointed to the LSCplus folder.  
+2\. Type the following commond in one line:  
+               **./LSCplus**  
+3\. There will be outputs:
+```
+\=========== Welcome to LSCplus 2.0\_cpp ============
+                                        \*\*   
+        \*\*       \*\*\*\*\*         \*\*\*\*   \*\*\*\*\*   
+       \*\*       \*\*\*\*\*\*\*      \*\*\*\*\*\*\*   \*\*    
+      \*\*        \*\*          \*\*               
+     \*\*         \*\* \*\*      \*\*                
+    \*\*             \*\*      \*\*                
+   \*\*\*\*\*\*\*\*   \*\*\*\*\*\*\*      \*\*\*\*\*\*\*\*          
+   \*\*\*\*\*\*\*\*    \*\*\*\*\*        \*\*\*\*\*\*           
+
+================================================
+
+Start the Job ? (Y/N)y
+Start at: 12h 1m 51s
+Number of Threads: 20
+SCF Value: 60
+====== sort and unique SR data ======
+Finished at: 12h 1m 54s
+=========== solit SR data ===========
+Finished at: 12h 1m 55s
+========== Remove LR Tails ==========
+Finished at: 12h 1m 56s
+======= Compress SR & LR data =======
+finsish genome
+finsish genome
+...
+...
+...
+Finished at: 12h 2m 18s
+========== bowire2 index LR ==========
+Building a SMALL index
+Settings:
+  Output files: "temp/LR\_NoTails.fa.cps.\*.bt2"
+  Line rate: 6 (line is 64 bytes)
+ ...
+ ...
+ ...
+    ebwtTotLen: 7697472
+    ebwtTotSz: 7697472
+    color: 0
+    reverse: 1
+Total time for backward call to driver() for mirror index: 00:00:17
+Finished at: 12h 2m 43s
+====== bowtier2 SR.??.cps ======
+46744 reads; of these:
+  46744 (100.00%) were unpaired; of these:
+    37118 (79.41%) aligned 0 times
+    1788 (3.83%) aligned exactly 1 time
+    7838 (16.77%) aligned >1 times
+20.59% overall alignment rate
+...
+...
+...
+Finished at: 12h 3m 40s
+====== samParser SR.??.cps.nav ======
+Finished at: 12h 4m 0s
+========= generate LR\_SR map ==========
+sort finished at: 12h 4m 25s
+Done with generating LR\_SR.map
+Finished at: 12h 4m 34s
+========== Error Corrections ==========
+LR\_lines\_number: 31133
+Finished at: 12h 4m 57s
+========== Arrangement and Summarize ==========
+Done with corrected\_LR\_full.fa
+Done with corrected\_LR.fa
+
+Finished at: 12h 4m 57s
+All works have been done !
+```       
+
+**♦ Step 4 - Get output**
+
+1\. In the process of running LSCplus, two new folders are created:  
+**temp**:This is a temporary directory created during the execution of LSCplus. The results of the initial short reads mapping is stored here, so this directory can be quite large. Note: You can delete this folder after the job is done.  
+**output**:This is directory stores all the useful output files after executing LSCplus. It is also created during the execution of LSCplus. 2. Output Files:  
+**corrected\_LR.fa**: As long as there are short reads (SR) mapped to a long read, this long read can be corrected at the SR-covered regions. (Please see more details from the paper). The sequence from the left-most SR-covered base to the right-most SR-covered base is outputted in the file.  
+**corrected\_LR\_full.fa**: Although the terminus sequences are corrected, they are concatenated with their corrected sequence to be a "full" sequence. Thus, this sequence covers the equivalent length as the raw read and is outputted in the file.
