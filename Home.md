@@ -1,4 +1,4 @@
-### Welcome to the LSCplus wiki!
+# Welcome to the LSCplus wiki!
 ## A fast solution for improving long reads accuracy by short read alignment
 
 ## Introduction
