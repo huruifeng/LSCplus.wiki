@@ -17,6 +17,7 @@
 *   'Q' is used as a key word in LSCplus, There should be no any 'q' or 'Q' in reads files, including sequence tags.
 
 **♦ File Path**
+
      For a convient using and less configurations, we have set some limitions on LSCplus.
 *   LSCplus package contain an executable file: **LSCplus** and Four necessary folders: **bowtie2, data, script**.
 *   The names of four necessary folders should not be changed.
