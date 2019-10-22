@@ -14,7 +14,7 @@
 *   Single-end short reads are supported (Blank line is not allowed).
 *   fasta/fa format are supported for Short Reads.
 *   Length of short reads should be greater or equal to 50bp !
-*   **'Q' is used as a key word in LSCplus##, There should be no any 'q' or 'Q' in reads files, including sequence tags.
+*   **'Q' is used as a key word in LSCplus**, There should be no any 'q' or 'Q' in reads files, including sequence tags.
 
 **♦ File Path**
 
