@@ -25,11 +25,11 @@
     The position and name of Configuration file should not be changed.
 *   Reads files are recommended to using the default settings：data/LR.fa and data/SR.fa, but you can change these settings in Configuration file.
 
-♣ Configuration file
+## ♣ Configuration file
 
      This is the most important file. It is a text file that contains the path to your sequencer reads and the configuration settings. It is simple to edit and you will need to edit it once for each data-set.
 
-♦ Example [run.cfg](files/run.cfg) file
+**♦ Example [run.cfg](files/run.cfg) file**
 ```
 ###################################################
 #
