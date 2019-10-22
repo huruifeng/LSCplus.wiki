@@ -177,10 +177,9 @@ All works have been done !
 **♦ Step 4 - Get output**
 
 1\. In the process of running LSCplus, two new folders are created:  
-**temp**:This is a temporary directory created during the execution of LSCplus. The results of the initial short reads mapping is stored here, so this directory can be quite large. Note: You can delete this folder after the job is done.  
+*  **temp**:This is a temporary directory created during the execution of LSCplus. The results of the initial short reads mapping is stored here, so this directory can be quite large. Note: You can delete this folder after the job is done.  
+*  **output**:This is directory stores all the useful output files after executing LSCplus. It is also created during the execution of LSCplus. 
 
-**output**:This is directory stores all the useful output files after executing LSCplus. It is also created during the execution of LSCplus. 2. Output Files:  
-
-**corrected\_LR.fa**: As long as there are short reads (SR) mapped to a long read, this long read can be corrected at the SR-covered regions. (Please see more details from the paper). The sequence from the left-most SR-covered base to the right-most SR-covered base is outputted in the file.  
-
-**corrected\_LR\_full.fa**: Although the terminus sequences are corrected, they are concatenated with their corrected sequence to be a "full" sequence. Thus, this sequence covers the equivalent length as the raw read and is outputted in the file.
+2. Output Files:  
+*  **corrected\_LR.fa**: As long as there are short reads (SR) mapped to a long read, this long read can be corrected at the SR-covered regions. (Please see more details from the paper). The sequence from the left-most SR-covered base to the right-most SR-covered base is outputted in the file.  
+*  **corrected\_LR\_full.fa**: Although the terminus sequences are corrected, they are concatenated with their corrected sequence to be a "full" sequence. Thus, this sequence covers the equivalent length as the raw read and is outputted in the file.
