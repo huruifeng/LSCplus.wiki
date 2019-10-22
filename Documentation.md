@@ -29,7 +29,7 @@
 
      This is the most important file. It is a text file that contains the path to your sequencer reads and the configuration settings. It is simple to edit and you will need to edit it once for each data-set.
 
-**♦ Example [run.cfg](https://github.com/huruifeng/LSCplus/blob/master/data_example/data/data_example.tar.gz/run.cfg) file**
+**♦ Example [run.cfg](https://github.com/huruifeng/LSCplus/blob/master/data_example/data/run.cfg) file**
 ```
 ###################################################
 #
@@ -188,7 +188,7 @@ All works have been done !
 
      Only FASTA files are supported by the latest LSCplus. We have developed a toolkit (LSCplus\_toolkit) for preparing SR.fa and LR.fa file
 
-**♦ Download [LSCplus\_ToolKit](files/LSCplus_ToolKit.tar.gz)**
+**♦ Download [LSCplus\_ToolKit](https://github.com/huruifeng/LSCplus/blob/master/files/LSCplus_ToolKit.tar.gz)**
 
 1\. ConverToPacBio\_q2a.py
 ~~~
