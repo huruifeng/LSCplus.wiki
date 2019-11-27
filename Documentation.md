@@ -204,7 +204,7 @@ All works have been done !
 2. SR\_fastq2a.py
 ~~~
     usage: ./SR_fastq2a.py input_filename
-       or: or python SR_fastq2a.py input_filename
+       or: python SR_fastq2a.py input_filename
    
     Convert Short Reads FASTQ format to FASTA format.
     The default output is "output_"+input_filename'	
@@ -213,7 +213,7 @@ All works have been done !
 3. mergeSR.py 
 ~~~
     usage: ./mergeSR.py filename1 filename2
-       or: or mergeSR.py filename1 filename2
+       or: python mergeSR.py filename1 filename2
    
     Concatenate two short reads files
     The default output is SR.fa
@@ -222,7 +222,7 @@ All works have been done !
 4. selectTopN.py 
 ~~~
     usage: ./selectTopN.py input_file N output_file
-       or: or selectTopN.py input_file N output_file
+       or: python selectTopN.py input_file N output_file
    
     Selecte the aligned subsequences for the first N reads;
     and write to output_file
